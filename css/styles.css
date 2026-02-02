@@ -1079,3 +1079,75 @@ p:last-child {
         font-size: 2rem;
     }
 }
+
+/* -------------------- Dreamy Vintage Image Effects -------------------- */
+.dreamy-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.dreamy-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Warm, soft, dreamy look */
+    filter:
+        sepia(15%)
+        saturate(110%)
+        brightness(105%)
+        contrast(95%);
+    transition: all 0.5s ease;
+}
+
+/* Soft glow overlay */
+.dreamy-image::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        ellipse at center,
+        rgba(255, 250, 240, 0.15) 0%,
+        rgba(201, 162, 39, 0.08) 50%,
+        rgba(114, 47, 55, 0.12) 100%
+    );
+    pointer-events: none;
+    mix-blend-mode: overlay;
+}
+
+/* Subtle vignette */
+.dreamy-image::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    box-shadow: inset 0 0 60px rgba(62, 39, 35, 0.2);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Hover effect - slightly more vivid */
+.dreamy-image:hover img {
+    filter:
+        sepia(8%)
+        saturate(120%)
+        brightness(108%)
+        contrast(98%);
+    transform: scale(1.03);
+}
+
+/* Gallery specific dreamy style */
+.gallery__item.dreamy-image img {
+    filter:
+        sepia(12%)
+        saturate(115%)
+        brightness(102%)
+        contrast(97%);
+}
+
+/* About section image - extra warmth */
+.about__image-wrapper .dreamy-image img {
+    filter:
+        sepia(18%)
+        saturate(105%)
+        brightness(103%)
+        contrast(94%);
+}
