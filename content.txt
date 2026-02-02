@@ -1,0 +1,216 @@
+============================================================
+ANELAS BREAD AND BREAKFAST - CONTENT TEMPLATE
+============================================================
+
+Fill in each section below. Then either:
+1. Copy the content directly into index.html (replace the [REPLACE: ...] text)
+2. Or give this file to Claude and ask to update the website
+
+============================================================
+HERO SECTION
+============================================================
+
+Established Year: _____________ (e.g., 2010)
+
+Tagline: _________________________________________________
+(e.g., "A Timeless Retreat in the Heart of the Countryside")
+
+Hero Background Image: images/hero.jpg
+(A beautiful exterior or interior shot of your property)
+
+============================================================
+ABOUT SECTION
+============================================================
+
+Property/Host Photo: images/about.jpg
+(A welcoming photo of the property exterior, interior, or hosts)
+
+Opening Paragraph (Welcome visitors):
+_________________________________________________________
+_________________________________________________________
+_________________________________________________________
+
+History Paragraph (Your story):
+_________________________________________________________
+_________________________________________________________
+_________________________________________________________
+_________________________________________________________
+
+Philosophy Paragraph (What makes you special):
+_________________________________________________________
+_________________________________________________________
+_________________________________________________________
+_________________________________________________________
+
+============================================================
+ROOMS
+============================================================
+
+--- ROOM 1 ---
+Photo: images/room-1.jpg
+Name: ___________________________ (e.g., The Victoria Suite)
+Description (2-3 sentences):
+_________________________________________________________
+_________________________________________________________
+Sleeps: _____ guests
+Amenities (list 4-6):
+  - _______________________
+  - _______________________
+  - _______________________
+  - _______________________
+Price: From $_______ per night
+
+--- ROOM 2 ---
+Photo: images/room-2.jpg
+Name: ___________________________ (e.g., The Rose Chamber)
+Description (2-3 sentences):
+_________________________________________________________
+_________________________________________________________
+Sleeps: _____ guests
+Amenities (list 4-6):
+  - _______________________
+  - _______________________
+  - _______________________
+  - _______________________
+Price: From $_______ per night
+
+--- ROOM 3 ---
+Photo: images/room-3.jpg
+Name: ___________________________ (e.g., The Garden Suite)
+Description (2-3 sentences):
+_________________________________________________________
+_________________________________________________________
+Sleeps: _____ guests
+Amenities (list 4-6):
+  - _______________________
+  - _______________________
+  - _______________________
+  - _______________________
+Price: From $_______ per night
+
+(Add more rooms by copying the template above)
+
+============================================================
+GALLERY
+============================================================
+
+Add 8-12 photos to the images folder:
+- images/gallery-1.jpg  Caption: _________________________
+- images/gallery-2.jpg  Caption: _________________________
+- images/gallery-3.jpg  Caption: _________________________
+- images/gallery-4.jpg  Caption: _________________________
+- images/gallery-5.jpg  Caption: _________________________
+- images/gallery-6.jpg  Caption: _________________________
+- images/gallery-7.jpg  Caption: _________________________
+- images/gallery-8.jpg  Caption: _________________________
+
+Photo ideas:
+- Exterior of property
+- Dining room / breakfast area
+- Each room (bed, bathroom, view)
+- Common areas (sitting room, porch)
+- Garden or grounds
+- Breakfast spread
+- Local scenery
+- Unique features (fireplace, antiques, etc.)
+
+============================================================
+TESTIMONIALS
+============================================================
+
+--- TESTIMONIAL 1 ---
+Quote: "________________________________________________
+_________________________________________________________
+_______________________________________________________"
+Guest Name: ______________________
+Date: _____________ (e.g., December 2025)
+
+--- TESTIMONIAL 2 ---
+Quote: "________________________________________________
+_________________________________________________________
+_______________________________________________________"
+Guest Name: ______________________
+Date: _____________
+
+--- TESTIMONIAL 3 ---
+Quote: "________________________________________________
+_________________________________________________________
+_______________________________________________________"
+Guest Name: ______________________
+Date: _____________
+
+============================================================
+LOCATION
+============================================================
+
+Full Address:
+Street: _________________________________________________
+City, State/Province: ____________________________________
+Postal Code, Country: ____________________________________
+
+Getting Here (directions from major landmarks):
+_________________________________________________________
+_________________________________________________________
+_________________________________________________________
+
+Nearby Attractions (list 4-6):
+  - _______________________
+  - _______________________
+  - _______________________
+  - _______________________
+  - _______________________
+
+Google Maps Embed URL:
+(Go to Google Maps > Search your address > Share > Embed a map > Copy the src URL)
+_________________________________________________________
+
+============================================================
+CONTACT INFORMATION
+============================================================
+
+Phone Number: _______________________
+Email Address: _______________________
+
+Hours / Availability:
+Check-in: ______________ (e.g., 3 PM - 8 PM)
+Check-out: _____________ (e.g., by 11 AM)
+
+WhatsApp Number (with country code): _______________________
+Instagram URL: https://instagram.com/_______________________
+Facebook URL: https://facebook.com/_________________________
+
+Form Service:
+Sign up free at https://formspree.io
+Your Form ID: ___________________
+
+============================================================
+FOOTER
+============================================================
+
+Tagline (can be same as hero): ____________________________
+
+============================================================
+IMAGES CHECKLIST
+============================================================
+
+Add these images to the /images folder:
+
+[ ] hero.jpg        - Hero background (large, 1920x1080 or bigger)
+[ ] about.jpg       - About section photo
+[ ] room-1.jpg      - Room 1 photo
+[ ] room-2.jpg      - Room 2 photo
+[ ] room-3.jpg      - Room 3 photo
+[ ] gallery-1.jpg   - Gallery photo 1
+[ ] gallery-2.jpg   - Gallery photo 2
+[ ] gallery-3.jpg   - Gallery photo 3
+[ ] gallery-4.jpg   - Gallery photo 4
+[ ] gallery-5.jpg   - Gallery photo 5
+[ ] gallery-6.jpg   - Gallery photo 6
+[ ] gallery-7.jpg   - Gallery photo 7
+[ ] gallery-8.jpg   - Gallery photo 8
+
+Image tips:
+- Use high-quality photos (at least 1200px wide)
+- Landscape orientation works best
+- Consistent lighting and style
+- Compress images for web (tinypng.com is free)
